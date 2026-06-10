@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 世界杯观战指南 · 70岁专用大字版</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+            font-size: 24px; line-height: 2.0; color: #1a1a1a; background: #e8e4de;
+        }
+        .container {
+            max-width: 920px; margin: 0 auto; background: #fff;
+            padding: 50px 50px 60px;
+            box-shadow: 0 4px 30px rgba(0,0,0,0.08);
+        }
+        h1 {
+            font-size: 48px; font-weight: 800; text-align: center;
+            letter-spacing: 4px; color: #1b3a5c; margin-bottom: 10px;
+        }
+        .subtitle { text-align: center; font-size: 26px; color: #666; margin-bottom: 45px; }
+        .subtitle span {
+            display: inline-block; background: #1b3a5c; color: #fff;
+            padding: 8px 28px; border-radius: 30px; font-size: 22px; margin-top: 14px;
+        }
+        h2 {
+            font-size: 36px; font-weight: 700; color: #1b3a5c;
+            margin-top: 55px; margin-bottom: 20px;
+            padding-bottom: 10px; border-bottom: 4px solid #d4a017;
+        }
+        h3 { font-size: 30px; font-weight: 600; color: #2c3e50; margin-top: 34px; margin-bottom: 16px; }
+        p { margin-bottom: 18px; font-size: 24px; }
+
+        /* 信息框 */
+        .highlight-box {
+            background: #f0f4f8; border-left: 8px solid #1b3a5c;
+            padding: 20px 26px; margin: 26px 0; border-radius: 0 12px 12px 0;
+            font-size: 24px; line-height: 1.8;
+        }
+        .highlight-gold { background: #fef9e7; border-left: 8px solid #d4a017; }
+        .highlight-red { background: #fdf0ef; border-left: 8px solid #c0392b; }
+        .highlight-green { background: #f0faf0; border-left: 8px solid #27ae60; }
+
+        .info-grid {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin: 22px 0;
+        }
+        .info-card {
+            background: #f8f6f2; padding: 20px 24px; border-radius: 14px; font-size: 24px; line-height: 1.7;
+        }
+        .info-card .label {
+            font-weight: 700; color: #1b3a5c; display: block; margin-bottom: 6px; font-size: 22px;
+        }
+
+        /* 小组卡片 */
+        .group-card {
+            background: #faf8f4; border: 2px solid #ddd0b8; border-radius: 16px;
+            padding: 26px 30px 30px; margin-bottom: 30px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+        }
+        .group-header {
+            display: flex; align-items: baseline; gap: 16px; margin-bottom: 18px; flex-wrap: wrap;
+        }
+        .group-label { font-size: 34px; font-weight: 800; color: #1b3a5c; }
+        .group-tag {
+            font-size: 20px; color: #888; background: #e8e0d0;
+            padding: 4px 18px; border-radius: 20px;
+        }
+
+        /* 球队介绍 */
+        .team-intro {
+            padding: 12px 0 14px; border-bottom: 1px solid #e0d5c0;
+            font-size: 23px; line-height: 1.8;
+        }
+        .team-intro:last-of-type { border-bottom: none; }
+        .team-intro .team-head {
+            font-size: 26px; font-weight: 700; margin-bottom: 4px;
+            display: flex; align-items: center; flex-wrap: wrap; gap: 8px;
+        }
+        .team-intro .team-head .flag { font-size: 30px; }
+        .team-intro .team-desc { color: #444; margin-bottom: 2px; }
+
+        .star-name { color: #c0392b; font-weight: 700; }
+        .star-player-line {
+            font-size: 21px; color: #1b3a5c; margin-top: 2px; line-height: 1.6;
+        }
+        .star-hint { color: #888; font-size: 20px; }
+        .must-watch {
+            display: inline-block; background: #c0392b; color: #fff;
+            font-size: 18px; padding: 3px 16px; border-radius: 20px; font-weight: 600;
+        }
+
+        /* 星级评定 */
+        .star-rating {
+            font-size: 24px; letter-spacing: 2px; display: inline-block; vertical-align: middle;
+        }
+        .star-full { color: #d4a017; }
+        .star-empty { color: #d0c8b8; }
+
+        /* 排名预测框 */
+        .predict-box {
+            background: #eef4fb; border: 2px solid #b8cfe0; border-radius: 12px;
+            padding: 18px 24px; margin-top: 18px; font-size: 22px;
+        }
+        .predict-box .p-title {
+            font-weight: 700; color: #1b3a5c; font-size: 24px; margin-bottom: 8px;
+        }
+        .predict-row {
+            display: flex; align-items: center; gap: 10px; padding: 5px 0;
+        }
+        .predict-rank {
+            font-weight: 700; color: #c0392b; min-width: 48px;
+        }
+        .predict-flag { font-size: 26px; }
+
+        /* 重点比赛框 */
+        .key-match-box {
+            background: #fef9e7; border: 2px solid #d4a017; border-radius: 12px;
+            padding: 20px 24px; margin-top: 18px; font-size: 22px; line-height: 1.7;
+        }
+        .key-match-box .km-title {
+            font-weight: 700; color: #c0392b; font-size: 24px; margin-bottom: 10px;
+        }
+        .key-match-box .km-info {
+            color: #1b3a5c; font-weight: 600; display: block; margin-top: 0;
+        }
+        .key-match-box .km-desc {
+            margin-top: 4px; line-height: 1.7;
+        }
+        .key-match-box .km-sep {
+            margin-top: 14px; padding-top: 12px; border-top: 1px dashed #e8d8b8;
+        }
+
+        /* 城市 */
+        .city-list {
+            display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin: 20px 0;
+        }
+        .city-item {
+            background: #f0f4f8; padding: 10px 16px; border-radius: 10px;
+            font-size: 22px; line-height: 1.6;
+        }
+
+        /* 赛程表 */
+        .matchday {
+            background: #faf8f4; border: 2px solid #ddd0b8; border-radius: 14px;
+            padding: 20px 26px 24px; margin-bottom: 20px;
+        }
+        .matchday-header {
+            font-size: 26px; font-weight: 700; color: #1b3a5c; margin-bottom: 14px;
+            display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap;
+        }
+        .matchday .md-label {
+            background: #1b3a5c; color: #fff; padding: 2px 16px; border-radius: 20px; font-size: 18px;
+        }
+        .match-row {
+            display: flex; align-items: baseline; padding: 8px 0;
+            border-bottom: 1px solid #eee; font-size: 22px; flex-wrap: wrap;
+        }
+        .match-row:last-of-type { border-bottom: none; }
+        .match-time { font-weight: 700; color: #1b3a5c; min-width: 110px; font-size: 22px; }
+        .match-time-sub { font-weight: 700; color: #999; min-width: 110px; font-size: 22px; }
+        .match-vs { font-weight: 600; min-width: 280px; }
+        .match-group { color: #888; font-size: 18px; margin-left: 10px; }
+        .match-star { color: #c0392b; font-weight: 700; margin-left: 8px; }
+        .matchday-highlight {
+            background: #fef9e7; border-left: 6px solid #d4a017;
+            padding: 12px 18px; margin-top: 12px; border-radius: 0 8px 8px 0; font-size: 21px;
+        }
+
+        /* 淘汰赛时间线 */
+        .timeline { margin: 24px 0; }
+        .timeline-row {
+            display: flex; align-items: baseline; padding: 12px 0;
+            border-bottom: 2px solid #eee; font-size: 23px; flex-wrap: wrap;
+        }
+        .timeline-date { font-weight: 700; color: #1b3a5c; min-width: 180px; font-size: 23px; }
+
+        /* 观赛贴士 */
+        .tip-card {
+            display: flex; gap: 20px; background: #f8f6f2;
+            padding: 22px 26px; border-radius: 14px; margin-bottom: 20px;
+            font-size: 24px; line-height: 1.7;
+        }
+        .tip-icon { font-size: 40px; flex-shrink: 0; }
+
+        .footer {
+            text-align: center; color: #999; font-size: 20px;
+            margin-top: 60px; padding-top: 36px;
+            border-top: 2px solid #e0d5c0; line-height: 2.2;
+        }
+        .action-bar { text-align: center; margin: 40px 0 10px; }
+        .print-btn {
+            background: #1b3a5c; color: #fff; border: none;
+            padding: 18px 50px; font-size: 24px; border-radius: 40px;
+            cursor: pointer; font-weight: 600;
+        }
+        .print-btn:hover { background: #2c5282; }
+
+        /* 重点比赛推荐表 */
+        .key-table {
+            width: 100%; border-collapse: collapse; font-size: 23px; margin: 20px 0;
+        }
+        .key-table th {
+            background: #1b3a5c; color: #fff; padding: 14px 16px; text-align: left;
+        }
+        .key-table td {
+            padding: 12px 16px; border-bottom: 1px solid #e0d5c0;
+        }
+        .key-table tr.highlight-row td {
+            background: #fef9e7; font-weight: 700;
+        }
+
+        
+        @media print {
+            .print-btn { display: none; }
+            body { background: #fff; }
+            .container { box-shadow: none; padding: 20px; }
+        }
+
+        /* ===== 手机端适配 ===== */
+        @media (max-width: 768px) {
+            body { font-size: 18px; line-height: 1.8; }
+            .container { padding: 18px 12px; }
+            
+            h1 { font-size: 28px; letter-spacing: 2px; margin-bottom: 6px; }
+            .subtitle { font-size: 20px; margin-bottom: 24px; }
+            .subtitle span { font-size: 18px; padding: 4px 18px; margin-top: 8px; }
+            
+            h2 { font-size: 26px; margin-top: 32px; margin-bottom: 14px; }
+            h3 { font-size: 22px; margin-top: 22px; margin-bottom: 10px; }
+            p { font-size: 18px; margin-bottom: 12px; }
+
+            .highlight-box {
+                font-size: 18px; padding: 14px 16px; margin: 18px 0; line-height: 1.7;
+            }
+
+            .info-grid { grid-template-columns: 1fr; gap: 12px; margin: 14px 0; }
+            .info-card { font-size: 18px; padding: 14px 16px; }
+            .info-card .label { font-size: 18px; }
+
+            /* 城市列表：2列 */
+            .city-list { grid-template-columns: 1fr 1fr; gap: 6px; margin: 14px 0; }
+            .city-item { font-size: 17px; padding: 8px 12px; }
+
+            /* 小组卡片 */
+            .group-card { padding: 16px 14px 20px; margin-bottom: 18px; }
+            .group-header { margin-bottom: 12px; gap: 8px; }
+            .group-label { font-size: 26px; }
+            .group-tag { font-size: 16px; padding: 2px 12px; }
+
+            .team-intro { padding: 8px 0 10px; font-size: 18px; line-height: 1.7; }
+            .team-intro .team-head { font-size: 20px; margin-bottom: 2px; gap: 4px; }
+            .team-intro .team-head .flag { font-size: 24px; }
+            .star-player-line { font-size: 17px; line-height: 1.5; }
+            .star-rating { font-size: 20px; }
+            .star-hint { font-size: 16px; }
+
+            /* 排名预测 */
+            .predict-box { padding: 12px 14px; margin-top: 12px; font-size: 18px; }
+            .predict-box .p-title { font-size: 20px; }
+            .predict-row { gap: 6px; padding: 3px 0; }
+            .predict-rank { min-width: 36px; font-size: 16px; }
+            .predict-flag { font-size: 20px; }
+
+            /* 重点比赛 */
+            .key-match-box { padding: 12px 14px; margin-top: 12px; font-size: 18px; }
+            .key-match-box .km-title { font-size: 20px; }
+            .key-match-box .km-desc { font-size: 17px; }
+            .key-match-box .km-info { font-size: 17px; word-break: break-word; }
+
+            /* 赛程表 */
+            .matchday { padding: 14px 14px 18px; margin-bottom: 14px; }
+            .matchday-header { font-size: 20px; margin-bottom: 10px; }
+            .matchday .md-label { font-size: 14px; padding: 2px 12px; }
+            .match-row { font-size: 17px; padding: 6px 0; gap: 2px; }
+            .match-time { font-size: 17px; min-width: 65px; }
+            .match-time-sub { font-size: 17px; min-width: 65px; }
+            .match-vs { font-size: 17px; min-width: 0; }
+            .match-group { font-size: 14px; margin-left: 4px; }
+            .match-star { font-size: 14px; }
+            .matchday-highlight { font-size: 17px; padding: 10px 14px; }
+
+            /* 淘汰赛时间线 */
+            .timeline-row { font-size: 18px; padding: 8px 0; }
+            .timeline-date { font-size: 18px; min-width: 120px; }
+
+            /* 观赛贴士 */
+            .tip-card { font-size: 18px; padding: 14px 16px; gap: 12px; margin-bottom: 14px; }
+            .tip-icon { font-size: 32px; }
+
+            /* 重点比赛表格 */
+            .key-table { font-size: 17px; }
+            .key-table th { padding: 10px 8px; font-size: 17px; }
+            .key-table td { padding: 8px 8px; font-size: 16px; }
+
+            .action-bar { margin: 24px 0 10px; }
+            .print-btn { font-size: 20px; padding: 14px 30px; }
+
+            .footer { font-size: 16px; margin-top: 36px; padding-top: 24px; }
+        }
+
+        /* 超小屏手机 */
+        @media (max-width: 420px) {
+            .container { padding: 12px 8px; }
+            h1 { font-size: 24px; }
+            .match-row { flex-direction: column; align-items: flex-start; padding: 5px 0; }
+            .match-time { min-width: auto; }
+            .match-time-sub { min-width: auto; }
+            .city-list { grid-template-columns: 1fr 1fr; }
+            .city-item { font-size: 15px; padding: 6px 10px; }
+            .star-rating { font-size: 17px; }
+        }
+
+    </style><body>
+
+<div class="container">
+
+    <h1>🏆 2026 世界杯观战指南</h1>
+    <div class="subtitle">
+        给家里的老球迷 · 超大字体 · 每队星级评定 + 出线预测
+        <br><span>⚽ 2026.6.12 ～ 7.20</span>
+    </div>
+
+    <!-- ===== 一、基本信息 ===== -->
+    <h2>一、今年世界杯在哪里办？</h2>
+    <p><strong>时间：</strong>2026 年 6 月 12 日 ～ 7 月 20 日</p>
+    <p><strong>地点：</strong>美国 · 加拿大 · 墨西哥 三国联办，世界杯史上第一次！</p>
+    <p><strong>开幕式 + 揭幕战：</strong>6 月 12 日（周六）凌晨 3:00，墨西哥 vs 南非</p>
+    <p><strong>决赛：</strong>7 月 20 日（周一）凌晨 3:00，纽约大都会体育场</p>
+    <div class="highlight-box">
+        <strong>📌 今年最大的变化：</strong>以前 32 队，今年扩到 <strong>48 支球队</strong>，总共 <strong>104 场比赛</strong>！
+    </div>
+
+    <h3>16 个主办城市</h3>
+    <div class="city-list">
+        <div class="city-item">🇺🇸 洛杉矶</div>
+        <div class="city-item">🇺🇸 纽约（决赛）</div>
+        <div class="city-item">🇺🇸 迈阿密</div>
+        <div class="city-item">🇺🇸 达拉斯</div>
+        <div class="city-item">🇺🇸 休斯顿</div>
+        <div class="city-item">🇺🇸 旧金山</div>
+        <div class="city-item">🇺🇸 西雅图</div>
+        <div class="city-item">🇺🇸 波士顿</div>
+        <div class="city-item">🇺🇸 亚特兰大</div>
+        <div class="city-item">🇺🇸 费城</div>
+        <div class="city-item">🇺🇸 堪萨斯城</div>
+        <div class="city-item">🇲🇽 墨西哥城</div>
+        <div class="city-item">🇲🇽 瓜达拉哈拉</div>
+        <div class="city-item">🇲🇽 蒙特雷</div>
+        <div class="city-item">🇨🇦 多伦多</div>
+        <div class="city-item">🇨🇦 温哥华</div>
+    </div>
+
+    <!-- ===== 二、赛制 ===== -->
+    <h2>二、今年有什么不一样？</h2>
+    <div class="info-grid">
+        <div class="info-card"><span class="label">📊 球队数量</span>以前 <s>32 队</s> → <strong>今年 48 队</strong></div>
+        <div class="info-card"><span class="label">📅 比赛场次</span>以前 <s>64 场</s> → <strong>今年 104 场</strong></div>
+        <div class="info-card"><span class="label">🗂️ 分组方式</span>12 个小组，每组 4 队</div>
+        <div class="info-card"><span class="label">🚀 出线规则</span>前 2 名 + 8 个最好的第 3 名 → 32 强淘汰赛</div>
+    </div>
+
+    <!-- ===== 三、中国队 ===== -->
+    <h2>三、中国队这次去了吗？</h2>
+    <div class="highlight-box highlight-red">
+        <strong>😔 很遗憾，这次没有中国队。</strong><br>
+        虽然 18 强赛赢了巴林和印尼，但最后还是差了一点点。<br>
+        <strong>不过别走开！</strong>下面给您详细介绍 12 个小组 48 支球队，看球更有滋味。
+    </div>
+
+    <!-- ===== 四、12 个小组 ===== -->
+    <h2>四、12 个小组 & 每队详细介绍</h2>
+
+    <p class="star-hint">
+        ★ = 实力星级（五星最高） | 右侧为小组出线排名预测
+    </p>
+
+    <!-- ======================== A 组 ======================== -->
+    <div class="group-card">
+        <div class="group-header">
+            <span class="group-label">A 组</span>
+            <span class="group-tag">东道主亮相</span>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇲🇽</span> 墨西哥 <span class="star-rating"><span class="star-full">★★★★</span><span class="star-empty">★</span></span></div>
+            <div class="team-desc">中北美足球老大，世界杯常客，曾经打进过八强。主场作战是他们最大的优势，墨西哥球迷的热情世界闻名。踢法灵活快速。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">希门尼斯</span>（前锋，冲击力强）· <span class="star-name">洛萨诺</span>（边锋，速度快）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇿🇦</span> 南非 <span class="star-rating"><span class="star-full">★★★</span><span class="star-empty">★★</span></span></div>
+            <div class="team-desc">非洲传统强队，2010 年世界杯主办国。球员身体素质好，速度飞快，擅长快速反击。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">珀西·陶</span>（前锋，盘带出色）· <span class="star-name">莫科纳</span>（中场，组织核心）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇰🇷</span> 韩国 <span class="star-rating"><span class="star-full">★★★½</span><span class="star-empty">★</span></span></div>
+            <div class="team-desc">亚洲足球的代表，2002 年世界杯打进四强。以跑不死的精神著称，全场都在拼抢。球衣红色，被称为"红魔"。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">孙兴慜</span>（队长，亚洲历史最佳）· <span class="star-name">李刚仁</span>（中场，技术细腻）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇨🇿</span> 捷克 <span class="star-rating"><span class="star-full">★★★</span><span class="star-empty">★★</span></span></div>
+            <div class="team-desc">东欧传统劲旅，曾经拿到欧洲杯亚军。风格硬朗，球员身材高大、头球能力强。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">希克</span>（高中锋，身高 1 米 91）· <span class="star-name">绍切克</span>（中场，防守硬朗）</div>
+        </div>
+
+        <div class="predict-box">
+            <div class="p-title">🔮 小组出线排名预测</div>
+            <div class="predict-row"><span class="predict-rank">🥇 第 1</span><span class="predict-flag">🇲🇽</span> 墨西哥（东道主优势，主场气氛加成）</div>
+            <div class="predict-row"><span class="predict-rank">🥈 第 2</span><span class="predict-flag">🇰🇷</span> 韩国（孙兴慜领军，亚洲最强战力）</div>
+            <div class="predict-row"><span class="predict-rank">🥉 第 3</span><span class="predict-flag">🇨🇿</span> 捷克（可能以最好第三名出线）</div>
+            <div class="predict-row"><span class="predict-rank">第 4</span><span class="predict-flag">🇿🇦</span> 南非（实力稍逊，但有机会爆冷）</div>
+        </div>
+
+        <div class="key-match-box">
+            <div class="km-title">⚽ A 组重点比赛</div>
+            <div class="km-info">🇲🇽 墨西哥 vs 南非 🇿🇦 — 🗓️ 6月12日（周六）03:00 | ⭐ 揭幕战！</div>
+            <div class="km-desc">世界杯开幕大戏！墨西哥城阿兹特克体育场，东道主墨西哥迎战南非。重现 2010 年世界杯首战对阵，墨西哥球迷的绿色海洋将沸腾整个体育场。凌晨 3 点开球，铁杆球迷不容错过。</div>
+            <div class="km-info km-sep">🇰🇷 韩国 vs 捷克 🇨🇿 — 🗓️ 6月12日（周六）10:00</div>
+            <div class="km-desc">亚洲一哥孙兴慜对阵捷克高塔希克。韩国队的跑不死精神 vs 东欧硬朗风格，两队都想争取小组出线的关键三分。</div>
+            <div class="km-info km-sep">🇲🇽 墨西哥 vs 韩国 🇰🇷 — 🗓️ 6月19日（周六）09:00 | CCTV-5</div>
+            <div class="km-desc">孙兴慜挑战东道主！墨西哥绿色海洋 vs 韩国红魔，气氛火爆。早上 9 点开球，吃完早餐正好看。</div>
+        </div>
+    </div>
+
+    <!-- ======================== B 组 ======================== -->
+    <div class="group-card">
+        <div class="group-header">
+            <span class="group-label">B 组</span>
+            <span class="group-tag">黑马扎堆</span>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇨🇦</span> 加拿大 <span class="star-rating"><span class="star-full">★★★½</span><span class="star-empty">★</span></span></div>
+            <div class="team-desc">东道主之一，近几年进步神速。球衣红色，队徽是枫叶。戴维斯是世界顶级左后卫，速度极快。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">阿方索·戴维斯</span>（左后卫，速度惊人）· <span class="star-name">乔纳森·戴维</span>（前锋，射术精湛）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇧🇦</span> 波黑 <span class="star-rating"><span class="star-full">★★★</span><span class="star-empty">★★</span></span></div>
+            <div class="team-desc">巴尔干足球强队，东欧风格，技术细腻。老将哲科今年 40 岁，最后一届世界杯，身高 1 米 93。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">哲科</span>（40岁老将，最后一届）· <span class="star-name">皮亚尼奇</span>（中场，传球大师）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇶🇦</span> 卡塔尔 <span class="star-rating"><span class="star-full">★★★</span><span class="star-empty">★★</span></span></div>
+            <div class="team-desc">2022 年世界杯主办国，两届亚洲杯冠军。投入巨大，踢法讲究传控。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">阿菲夫</span>（亚洲最佳球员之一）· <span class="star-name">阿里</span>（前锋，亚洲杯金靴）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇨🇭</span> 瑞士 <span class="star-rating"><span class="star-full">★★★★</span><span class="star-empty">★</span></span></div>
+            <div class="team-desc">欧洲大赛常客，以防守稳固著称，经常爆冷击败强队。大赛经验丰富。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">扎卡</span>（中场核心，传球精准）· <span class="star-name">索默</span>（门将，反应神速）</div>
+        </div>
+
+        <div class="predict-box">
+            <div class="p-title">🔮 小组出线排名预测</div>
+            <div class="predict-row"><span class="predict-rank">🥇 第 1</span><span class="predict-flag">🇨🇭</span> 瑞士（大赛经验最丰富，最稳定）</div>
+            <div class="predict-row"><span class="predict-rank">🥈 第 2</span><span class="predict-flag">🇨🇦</span> 加拿大（东道主优势，戴维斯决定上限）</div>
+            <div class="predict-row"><span class="predict-rank">🥉 第 3</span><span class="predict-flag">🇧🇦</span> 波黑（哲科最后一舞，可能制造惊喜）</div>
+            <div class="predict-row"><span class="predict-rank">第 4</span><span class="predict-flag">🇶🇦</span> 卡塔尔（亚洲冠军需证明自己）</div>
+        </div>
+
+        <div class="key-match-box">
+            <div class="km-title">⚽ B 组重点比赛</div>
+            <div class="km-info">🇨🇦 加拿大 vs 波黑 🇧🇦 — 🗓️ 6月13日（周日）03:00</div>
+            <div class="km-desc">东道主加拿大首秀！阿方索·戴维斯的速度风暴 vs 哲科的经验。加拿大足球新时代的开始。</div>
+            <div class="km-info km-sep">🇨🇭 瑞士 vs 加拿大 🇨🇦 — 🗓️ 6月25日（周五）03:00 | 咪咕视频</div>
+            <div class="km-desc">小组出线关键战！瑞士的钢铁防线对阵戴维斯的极速突破，很可能决定谁从这个最"平均"的小组出线。</div>
+            <div class="km-info km-sep">🇨🇭 瑞士 vs 波黑 🇧🇦 — 🗓️ 6月19日（周六）03:00</div>
+            <div class="km-desc">扎卡的中场对决 vs 哲科的高空轰炸。欧洲两大劲旅的直接对话，谁赢谁就占住出线主动权。</div>
+        </div>
+    </div>
+
+    <!-- ======================== C 组 ======================== -->
+    <div class="group-card">
+        <div class="group-header">
+            <span class="group-label">C 组</span>
+            <span class="group-tag">桑巴军团</span>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇧🇷</span> 巴西 <span class="star-rating"><span class="star-full">★★★★★</span></span> <span class="must-watch">夺冠热门</span></div>
+            <div class="team-desc">世界杯历史上最成功的球队，五次夺冠，被称为"五星巴西"。桑巴风格，球员技术华丽，世界排名第一。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">维尼修斯</span>（边锋，世界顶级）· <span class="star-name">罗德里戈</span>（前锋，技术华丽）· <span class="star-name">马尔基尼奥斯</span>（队长，后防核心）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇲🇦</span> 摩洛哥 <span class="star-rating"><span class="star-full">★★★★</span><span class="star-empty">★</span></span></div>
+            <div class="team-desc">上届世界杯四强，非洲骄傲！防守非常出色，五场比赛只丢一球。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">哈基米</span>（边后卫，世界顶级）· <span class="star-name">齐耶赫</span>（边锋，传球大师）· <span class="star-name">恩·内斯里</span>（前锋，头球出色）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇭🇹</span> 海地 <span class="star-rating"><span class="star-full">★★½</span><span class="star-empty">★★★</span></span></div>
+            <div class="team-desc">加勒比岛国，今年重返世界杯舞台。球员身体条件出色、爆发力好。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">纳宗</span>（前锋，抢点能力强）· <span class="star-name">皮埃罗</span>（后卫，防守核心）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🏴󠁧󠁢󠁳󠁣󠁴󠁿</span> 苏格兰 <span class="star-rating"><span class="star-full">★★★</span><span class="star-empty">★★</span></span></div>
+            <div class="team-desc">英伦三岛的一员，风格硬朗、讲究身体对抗。球迷非常狂热。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">麦克托米奈</span>（中场，攻守兼备）· <span class="star-name">罗伯逊</span>（左后卫，利物浦主力）</div>
+        </div>
+
+        <div class="predict-box">
+            <div class="p-title">🔮 小组出线排名预测</div>
+            <div class="predict-row"><span class="predict-rank">🥇 第 1</span><span class="predict-flag">🇧🇷</span> 巴西（五星巴西，小组第一无悬念）</div>
+            <div class="predict-row"><span class="predict-rank">🥈 第 2</span><span class="predict-flag">🇲🇦</span> 摩洛哥（上届四强实力明显占优）</div>
+            <div class="predict-row"><span class="predict-rank">🥉 第 3</span><span class="predict-flag">🏴󠁧󠁢󠁳󠁣󠁴󠁿</span> 苏格兰（有机会争最好第三名）</div>
+            <div class="predict-row"><span class="predict-rank">第 4</span><span class="predict-flag">🇭🇹</span> 海地（首次参赛，积累经验）</div>
+        </div>
+
+        <div class="key-match-box">
+            <div class="km-title">⚽ C 组重点比赛</div>
+            <div class="km-info">🇧🇷 巴西 vs 摩洛哥 🇲🇦 — 🗓️ 6月14日（周一）06:00 | CCTV-5</div>
+            <div class="km-desc">五星巴西对阵上届四强摩洛哥！维尼修斯和哈基米这两位皇马队友各为其主。巴西的桑巴进攻 vs 摩洛哥的铁血防守。早上 6 点开球，起床打开电视正好看。</div>
+            <div class="km-info km-sep">🏴󠁧󠁢󠁳󠁣󠁴󠁿 苏格兰 vs 摩洛哥 🇲🇦 — 🗓️ 6月20日（周日）06:00</div>
+            <div class="km-desc">英伦硬汉对阵非洲雄狮！苏格兰的英式冲吊 vs 摩洛哥的技术流防守反击。</div>
+            <div class="km-info km-sep">🇧🇷 巴西 vs 苏格兰 🏴󠁧󠁢󠁳󠁣󠁴󠁿 — 🗓️ 6月25日（周五）06:00</div>
+            <div class="km-desc">巴西的桑巴足球 vs 苏格兰的英式硬朗，风格迥异的碰撞。</div>
+        </div>
+    </div>
+
+    <!-- ======================== D 组 ======================== -->
+    <div class="group-card">
+        <div class="group-header">
+            <span class="group-label">D 组</span>
+            <span class="group-tag">美国队长</span>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇺🇸</span> 美国 <span class="star-rating"><span class="star-full">★★★★</span><span class="star-empty">★</span></span> <span class="must-watch">东道主</span></div>
+            <div class="team-desc">东道主之一，足球水平快速提升。一批在欧洲踢球的球员涌现。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">普利西奇</span>（"美国队长"，AC米兰）· <span class="star-name">麦肯尼</span>（中场，跑动能力超强）· <span class="star-name">德斯特</span>（边后卫，速度快）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇵🇾</span> 巴拉圭 <span class="star-rating"><span class="star-full">★★★</span><span class="star-empty">★★</span></span></div>
+            <div class="team-desc">南美传统劲旅，两次打进世界杯八强。球风硬朗、拼抢凶狠。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">阿尔米隆</span>（前锋，速度极快）· <span class="star-name">巴尔武埃纳</span>（后卫，防守硬汉）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇦🇺</span> 澳大利亚 <span class="star-rating"><span class="star-full">★★★</span><span class="star-empty">★★</span></span></div>
+            <div class="team-desc">大洋洲足球强国，球员身材高大，擅长高空球和定位球。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">杰克逊·欧文</span>（队长，中场核心，红发好认）· <span class="star-name">麦格里</span>（前锋，速度快）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇹🇷</span> 土耳其 <span class="star-rating"><span class="star-full">★★★½</span><span class="star-empty">★</span></span></div>
+            <div class="team-desc">2002 年世界杯季军，足球风格激情四射。恰尔汗奥卢的任意球是一绝。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">恰尔汗奥卢</span>（任意球大师，国米核心）· <span class="star-name">伊尔马兹</span>（前锋，冲击力强）</div>
+        </div>
+
+        <div class="predict-box">
+            <div class="p-title">🔮 小组出线排名预测</div>
+            <div class="predict-row"><span class="predict-rank">🥇 第 1</span><span class="predict-flag">🇺🇸</span> 美国（东道主优势，整体实力最强）</div>
+            <div class="predict-row"><span class="predict-rank">🥈 第 2</span><span class="predict-flag">🇹🇷</span> 土耳其（大赛经验丰富，进攻火力强）</div>
+            <div class="predict-row"><span class="predict-rank">🥉 第 3</span><span class="predict-flag">🇵🇾</span> 巴拉圭（南美硬骨头，可能搅局）</div>
+            <div class="predict-row"><span class="predict-rank">第 4</span><span class="predict-flag">🇦🇺</span> 澳大利亚（身体对抗不吃亏，但技术稍逊）</div>
+        </div>
+
+        <div class="key-match-box">
+            <div class="km-title">⚽ D 组重点比赛</div>
+            <div class="km-info">🇺🇸 美国 vs 巴拉圭 🇵🇾 — 🗓️ 6月13日（周日）09:00 | ⭐ 东道主首秀</div>
+            <div class="km-desc">美国队本届世界杯首次亮相！"美国队长"普利西奇带领东道主出战。上午 9 点开球，时间非常好。</div>
+            <div class="km-info km-sep">🇹🇷 土耳其 vs 美国 🇺🇸 — 🗓️ 6月26日（周六）10:00 | CCTV-5</div>
+            <div class="km-desc">东道主小组出线生死战！恰尔汗奥卢的任意球 vs 普利西奇的突破。上午 10 点，决定命运的一战。</div>
+            <div class="km-info km-sep">🇹🇷 土耳其 vs 巴拉圭 🇵🇾 — 🗓️ 6月19日（周六）12:00</div>
+            <div class="km-desc">土耳其激情足球 vs 巴拉圭硬朗球风，两支劲旅的直接对话。</div>
+        </div>
+    </div>
+
+    <!-- ======================== E 组 ======================== -->
+    <div class="group-card">
+        <div class="group-header">
+            <span class="group-label">E 组</span>
+            <span class="group-tag">德国战车</span>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇩🇪</span> 德国 <span class="star-rating"><span class="star-full">★★★★½</span></span> <span class="must-watch">传统豪门</span></div>
+            <div class="team-desc">四次世界杯冠军，以钢铁意志和严谨战术著称，被称为"德国战车"。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">穆西亚拉</span>（新星，盘带顶级）· <span class="star-name">京多安</span>（队长，中场大脑）· <span class="star-name">基米希</span>（全能战士）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇨🇼</span> 库拉索 <span class="star-rating"><span class="star-full">★★</span><span class="star-empty">★★★</span></span> <span class="must-watch">🎉 首次参赛</span></div>
+            <div class="team-desc">加勒比小岛国，人口仅 15 万，本届最令人惊喜的球队，历史上首次参赛。能站在世界杯赛场已是巨大胜利。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">巴库纳</span>（中场，球队核心）· <span class="star-name">扬加</span>（前锋，速度型）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇨🇮</span> 科特迪瓦 <span class="star-rating"><span class="star-full">★★★½</span><span class="star-empty">★</span></span></div>
+            <div class="team-desc">非洲传统强队，"非洲大象"，三次参加世界杯。上一代巨星德罗巴就来自这里。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">凯西</span>（中场，攻防枢纽）· <span class="star-name">阿莱</span>（前锋，身高体壮）· <span class="star-name">福法纳</span>（中场，防守悍将）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇪🇨</span> 厄瓜多尔 <span class="star-rating"><span class="star-full">★★★½</span><span class="star-empty">★</span></span></div>
+            <div class="team-desc">南美不可忽视的力量，球员身体素质和耐力出色。凯塞多是世界级中场。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">凯塞多</span>（中场，世界级抢断）· <span class="star-name">帕乔</span>（后卫，防守核心）</div>
+        </div>
+
+        <div class="predict-box">
+            <div class="p-title">🔮 小组出线排名预测</div>
+            <div class="predict-row"><span class="predict-rank">🥇 第 1</span><span class="predict-flag">🇩🇪</span> 德国（传统豪门，实力碾压）</div>
+            <div class="predict-row"><span class="predict-rank">🥈 第 2</span><span class="predict-flag">🇪🇨</span> 厄瓜多尔（南美新锐，防守反击犀利）</div>
+            <div class="predict-row"><span class="predict-rank">🥉 第 3</span><span class="predict-flag">🇨🇮</span> 科特迪瓦（非洲大象可能搅局）</div>
+            <div class="predict-row"><span class="predict-rank">第 4</span><span class="predict-flag">🇨🇼</span> 库拉索（重在参与，享受世界杯）</div>
+        </div>
+
+        <div class="key-match-box">
+            <div class="km-title">⚽ E 组重点比赛</div>
+            <div class="km-info">🇩🇪 德国 vs 库拉索 🇨🇼 — 🗓️ 6月15日（周二）01:00</div>
+            <div class="km-desc">德国战车首秀！世界冠军对阵本届大赛最令人惊喜的小国球队。库拉索能否复刻"丹麦童话"？</div>
+            <div class="km-info km-sep">🇩🇪 德国 vs 科特迪瓦 🇨🇮 — 🗓️ 6月21日（周一）04:00</div>
+            <div class="km-desc">德国战车 vs 非洲大象！穆西亚拉的天才盘带对阵凯西的力量型中场。</div>
+            <div class="km-info km-sep">🇪🇨 厄瓜多尔 vs 德国 🇩🇪 — 🗓️ 6月26日（周六）04:00</div>
+            <div class="km-desc">小组出线生死战！凯塞多 vs 德国中场群，南美新锐挑战传统豪门。</div>
+        </div>
+    </div>
+
+    <!-- ======================== F 组 ======================== -->
+    <div class="group-card">
+        <div class="group-header">
+            <span class="group-label">F 组</span>
+            <span class="group-tag">橙衣军团</span>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇳🇱</span> 荷兰 <span class="star-rating"><span class="star-full">★★★★½</span></span> <span class="must-watch">传统豪门</span></div>
+            <div class="team-desc">"无冕之王"，三次打进世界杯决赛。以"全攻全守"闻名，踢法华丽。球衣醒目的橙色。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">范迪克</span>（后防核心，身高 1 米 93）· <span class="star-name">德佩</span>（前锋，进攻核心）· <span class="star-name">弗兰基·德容</span>（中场，组织大师）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇯🇵</span> 日本 <span class="star-rating"><span class="star-full">★★★★</span><span class="star-empty">★</span></span></div>
+            <div class="team-desc">亚洲足球标杆，多次打进世界杯 16 强。技术细腻、团队默契，战术执行力超强。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">久保建英</span>（边锋，年少成名）· <span class="star-name">三笘薰</span>（边锋，突破犀利）· <span class="star-name">远藤航</span>（队长，防守中场）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇸🇪</span> 瑞典 <span class="star-rating"><span class="star-full">★★★½</span><span class="star-empty">★</span></span></div>
+            <div class="team-desc">北欧足球代表，身体强壮、防守稳固。出过伊布这样的巨星。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">吉奥克雷斯</span>（前锋，欧洲火热射手）· <span class="star-name">库卢塞夫斯基</span>（边锋，热刺主力）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇹🇳</span> 突尼斯 <span class="star-rating"><span class="star-full">★★★</span><span class="star-empty">★★</span></span></div>
+            <div class="team-desc">北非足球代表，多次参加世界杯，经常给强队制造麻烦。防守严密。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">斯基里</span>（中场，防守悍将）· <span class="star-name">哈兹里</span>（前锋，经验丰富）</div>
+        </div>
+
+        <div class="predict-box">
+            <div class="p-title">🔮 小组出线排名预测</div>
+            <div class="predict-row"><span class="predict-rank">🥇 第 1</span><span class="predict-flag">🇳🇱</span> 荷兰（无冕之王，小组第一最稳）</div>
+            <div class="predict-row"><span class="predict-rank">🥈 第 2</span><span class="predict-flag">🇯🇵</span> 日本（亚洲最强，出线希望大）</div>
+            <div class="predict-row"><span class="predict-rank">🥉 第 3</span><span class="predict-flag">🇸🇪</span> 瑞典（北欧劲旅，可能争第三出线）</div>
+            <div class="predict-row"><span class="predict-rank">第 4</span><span class="predict-flag">🇹🇳</span> 突尼斯（防守好但进攻乏力）</div>
+        </div>
+
+        <div class="key-match-box">
+            <div class="km-title">⚽ F 组重点比赛</div>
+            <div class="km-info">🇳🇱 荷兰 vs 日本 🇯🇵 — 🗓️ 6月15日（周二）04:00 | 咪咕视频</div>
+            <div class="km-desc">技术流巅峰对决！荷兰的全攻全守 vs 日本的传控。日本队能否再次战胜欧洲豪门？范迪克 vs 久保建英，值得一看。</div>
+            <div class="km-info km-sep">🇹🇳 突尼斯 vs 日本 🇯🇵 — 🗓️ 6月20日（周日）12:00 | ⭐ 世界杯第1000场</div>
+            <div class="km-desc">世界杯历史上第 1000 场比赛！突尼斯对阵日本，亚洲北非对决，意义非凡。</div>
+            <div class="km-info km-sep">🇳🇱 荷兰 vs 瑞典 🇸🇪 — 🗓️ 6月21日（周一）01:00</div>
+            <div class="km-desc">荷兰橙色风暴 vs 北欧海盗！范迪克领衔防线对抗瑞典新星吉奥克雷斯。</div>
+        </div>
+    </div>
+
+    <!-- ======================== G 组 ======================== -->
+    <div class="group-card">
+        <div class="group-header">
+            <span class="group-label">G 组</span>
+            <span class="group-tag">🔥 球星云集</span>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇧🇪</span> 比利时 <span class="star-rating"><span class="star-full">★★★★</span><span class="star-empty">★</span></span></div>
+            <div class="team-desc">"欧洲红魔"，世界排名长期位居第一。德布劳内还在！踢法华丽、攻击力强。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">德布劳内</span>（传球大师，世界级中场）· <span class="star-name">卢卡库</span>（前锋，"小魔兽"）· <span class="star-name">库尔图瓦</span>（门将，世界最佳之一）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇪🇬</span> 埃及 <span class="star-rating"><span class="star-full">★★★★</span><span class="star-empty">★</span></span></div>
+            <div class="team-desc">非洲足球旗帜，七次非洲杯冠军。萨拉赫是世界顶级前锋。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">萨拉赫</span>（"埃及之王"，世界顶级前锋）· <span class="star-name">埃尔内尼</span>（中场，拼抢积极）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇮🇷</span> 伊朗 <span class="star-rating"><span class="star-full">★★★</span><span class="star-empty">★★</span></span></div>
+            <div class="team-desc">亚洲排名靠前的传统强队，防守非常出色。身体对抗能力强。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">塔雷米</span>（前锋，效率高）· <span class="star-name">阿兹蒙</span>（前锋，"伊朗梅西"）· <span class="star-name">贾汉巴赫什</span>（边锋，速度快）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇳🇿</span> 新西兰 <span class="star-rating"><span class="star-full">★★½</span><span class="star-empty">★★★</span></span></div>
+            <div class="team-desc">大洋洲足球霸主，球员身材高大，擅长长传冲吊和定位球。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">克里斯·伍德</span>（高中锋，英超射手）· <span class="star-name">利伯拉托·卡卡切</span>（后卫，年轻新星）</div>
+        </div>
+
+        <div class="predict-box">
+            <div class="p-title">🔮 小组出线排名预测</div>
+            <div class="predict-row"><span class="predict-rank">🥇 第 1</span><span class="predict-flag">🇧🇪</span> 比利时（黄金一代最后的辉煌）</div>
+            <div class="predict-row"><span class="predict-rank">🥈 第 2</span><span class="predict-flag">🇪🇬</span> 埃及（萨拉赫决定比赛的能力太强）</div>
+            <div class="predict-row"><span class="predict-rank">🥉 第 3</span><span class="predict-flag">🇮🇷</span> 伊朗（防守好，可能搅局）</div>
+            <div class="predict-row"><span class="predict-rank">第 4</span><span class="predict-flag">🇳🇿</span> 新西兰（实力差距明显）</div>
+        </div>
+
+        <div class="key-match-box">
+            <div class="km-title">⚽ G 组重点比赛</div>
+            <div class="km-info">🇧🇪 比利时 vs 埃及 🇪🇬 — 🗓️ 6月16日（周三）03:00 | CCTV-5</div>
+            <div class="km-desc">德布劳内 vs 萨拉赫！两位世界级巨星正面交锋。比利时黄金一代最后征程，埃及之王能否掀翻欧洲红魔？</div>
+            <div class="km-info km-sep">🇧🇪 比利时 vs 伊朗 🇮🇷 — 🗓️ 6月22日（周二）03:00</div>
+            <div class="km-desc">欧洲红魔 vs 波斯铁骑！德布劳内的传球艺术 vs 伊朗的钢铁防线。</div>
+            <div class="km-info km-sep">🇳🇿 新西兰 vs 埃及 🇪🇬 — 🗓️ 6月22日（周二）09:00</div>
+            <div class="km-desc">萨拉赫面对新西兰巨人防线。埃及法老能否突破大洋洲高塔？</div>
+        </div>
+    </div>
+
+    <!-- ======================== H 组 ======================== -->
+    <div class="group-card">
+        <div class="group-header">
+            <span class="group-label">H 组</span>
+            <span class="group-tag">西班牙传控</span>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇪🇸</span> 西班牙 <span class="star-rating"><span class="star-full">★★★★½</span></span> <span class="must-watch">传统豪门</span></div>
+            <div class="team-desc">2010 年世界杯冠军，以传控打法（tiki-taka）闻名。天才亚马尔是本届最值得关注的新星。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">亚马尔</span>（17岁天才，巴萨新星）· <span class="star-name">罗德里</span>（中场，曼城核心）· <span class="star-name">佩德里</span>（中场，组织大师）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇨🇻</span> 佛得角 <span class="star-rating"><span class="star-full">★★½</span><span class="star-empty">★★★</span></span> <span class="must-watch">🎉 首次参赛</span></div>
+            <div class="team-desc">非洲西海岸小岛国，人口 50 多万，历史上首次闯入世界杯。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">门德斯</span>（前锋，队长）· <span class="star-name">蒙特罗</span>（中场，组织核心）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇸🇦</span> 沙特 <span class="star-rating"><span class="star-full">★★★</span><span class="star-empty">★★</span></span></div>
+            <div class="team-desc">亚洲老牌劲旅，上届世界杯爆冷击败最终冠军阿根廷。球员技术细腻。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">达瓦萨里</span>（边锋，亚洲顶级）· <span class="star-name">阿尔布莱坎</span>（前锋，速度型）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇺🇾</span> 乌拉圭 <span class="star-rating"><span class="star-full">★★★★</span><span class="star-empty">★</span></span></div>
+            <div class="team-desc">两次世界杯冠军（1930、1950），人口仅 300 多万却是足球强国。以硬朗和血性闻名。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">巴尔韦德</span>（全能中场，皇马主力）· <span class="star-name">努涅斯</span>（前锋，利物浦射手）· <span class="star-name">阿劳霍</span>（后卫，防守铁闸）</div>
+        </div>
+
+        <div class="predict-box">
+            <div class="p-title">🔮 小组出线排名预测</div>
+            <div class="predict-row"><span class="predict-rank">🥇 第 1</span><span class="predict-flag">🇪🇸</span> 西班牙（传控体系成熟，年轻新星涌现）</div>
+            <div class="predict-row"><span class="predict-rank">🥈 第 2</span><span class="predict-flag">🇺🇾</span> 乌拉圭（硬朗风格，大赛经验丰富）</div>
+            <div class="predict-row"><span class="predict-rank">🥉 第 3</span><span class="predict-flag">🇸🇦</span> 沙特（上届赢过阿根廷，有爆冷基因）</div>
+            <div class="predict-row"><span class="predict-rank">第 4</span><span class="predict-flag">🇨🇻</span> 佛得角（首次参赛，重在参与）</div>
+        </div>
+
+        <div class="key-match-box">
+            <div class="km-title">⚽ H 组重点比赛</div>
+            <div class="km-info">🇪🇸 西班牙 vs 佛得角 🇨🇻 — 🗓️ 6月16日（周三）00:00</div>
+            <div class="km-desc">西班牙传控 vs 首次参赛的佛得角！天才少年亚马尔的世界杯首秀，小岛国能否创造奇迹？</div>
+            <div class="km-info km-sep">🇸🇦 沙特 vs 乌拉圭 🇺🇾 — 🗓️ 6月16日（周三）06:00</div>
+            <div class="km-desc">沙特上届世界杯赢过阿根廷，这次面对两届冠军乌拉圭。亚洲速度 vs 南美硬朗。</div>
+            <div class="km-info km-sep">🇺🇾 乌拉圭 vs 西班牙 🇪🇸 — 🗓️ 6月27日（周日）08:00 | CCTV-5</div>
+            <div class="km-desc">硬朗的乌拉圭 vs 传控鼻祖西班牙！巴尔韦德和亚马尔的球星对决。上午 8 点，决定小组头名的关键战。</div>
+        </div>
+    </div>
+
+    <!-- ======================== I 组 ======================== -->
+    <div class="group-card">
+        <div class="group-header">
+            <span class="group-label">I 组</span>
+            <span class="group-tag">🔥 死亡之组</span>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇫🇷</span> 法国 <span class="star-rating"><span class="star-full">★★★★★</span></span> <span class="must-watch">夺冠热门</span></div>
+            <div class="team-desc">2018 年冠军、2022 年亚军，当今最强球队之一。姆巴佩是当今世界最强前锋。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">姆巴佩</span>（世界最强前锋之一）· <span class="star-name">格列兹曼</span>（老将，组织核心）· <span class="star-name">萨利巴</span>（后卫，阿森纳铁闸）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇸🇳</span> 塞内加尔 <span class="star-rating"><span class="star-full">★★★½</span><span class="star-empty">★</span></span></div>
+            <div class="team-desc">非洲冠军（2021 年），非洲排名最高。球员身体素质出色。马内还在踢。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">马内</span>（老将，发型有特点）· <span class="star-name">库利巴利</span>（后卫，防守领袖）· <span class="star-name">萨尔</span>（边锋，速度飞快）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇮🇶</span> 伊拉克 <span class="star-rating"><span class="star-full">★★½</span><span class="star-empty">★★★</span></span></div>
+            <div class="team-desc">西亚传统强队，2007 年亚洲杯冠军。有不屈的精神。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">侯赛因</span>（前锋，冲击力强）· <span class="star-name">阿里·阿德南</span>（边后卫，定位球好手）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇳🇴</span> 挪威 <span class="star-rating"><span class="star-full">★★★★</span><span class="star-empty">★</span></span></div>
+            <div class="team-desc">北欧代表，时隔多年重返世界杯。哈兰德是当今世界第一中锋。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">哈兰德</span>（世界第一中锋，金发好认）· <span class="star-name">厄德高</span>（队长，阿森纳中场核心）</div>
+        </div>
+
+        <div class="predict-box">
+            <div class="p-title">🔮 小组出线排名预测</div>
+            <div class="predict-row"><span class="predict-rank">🥇 第 1</span><span class="predict-flag">🇫🇷</span> 法国（卫冕亚军，实力碾压）</div>
+            <div class="predict-row"><span class="predict-rank">🥈 第 2</span><span class="predict-flag">🇳🇴</span> 挪威（哈兰德一人就能改变比赛）</div>
+            <div class="predict-row"><span class="predict-rank">🥉 第 3</span><span class="predict-flag">🇸🇳</span> 塞内加尔（非洲冠军可能以第三出线）</div>
+            <div class="predict-row"><span class="predict-rank">第 4</span><span class="predict-flag">🇮🇶</span> 伊拉克（实力差距较大）</div>
+        </div>
+
+        <div class="key-match-box">
+            <div class="km-title">⚽ I 组重点比赛</div>
+            <div class="km-info">🇫🇷 法国 vs 塞内加尔 🇸🇳 — 🗓️ 6月17日（周四）03:00</div>
+            <div class="km-desc">法非足球的正面交锋！法国队内过半球员有非洲血统，对阵非洲冠军塞内加尔。马内 vs 姆巴佩，看点十足。</div>
+            <div class="km-info km-sep">🇮🇶 伊拉克 vs 挪威 🇳🇴 — 🗓️ 6月17日（周四）06:00 | ⭐ 哈兰德亮相</div>
+            <div class="km-desc">哈兰德世界杯首秀！世界第一中锋将在世界杯赛场上第一次展现他的统治力。</div>
+            <div class="km-info km-sep">🇳🇴 挪威 vs 法国 🇫🇷 — 🗓️ 6月27日（周日）03:00 | CCTV-5 🔥</div>
+            <div class="km-desc">本届世界杯最值得期待的巅峰对决！哈兰德 vs 姆巴佩，当今足坛最强两大前锋直接PK。决定小组头名的生死战！</div>
+        </div>
+    </div>
+
+    <!-- ======================== J 组 ======================== -->
+    <div class="group-card">
+        <div class="group-header">
+            <span class="group-label">J 组</span>
+            <span class="group-tag">⭐ 梅西来了！</span>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇦🇷</span> 阿根廷 <span class="star-rating"><span class="star-full">★★★★★</span></span> <span class="must-watch">夺冠热门</span></div>
+            <div class="team-desc">上届世界杯冠军！梅西——足球史上最伟大的球员之一，今年 39 岁，最后一届世界杯。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">梅西</span>（39岁，最后一届！）· <span class="star-name">劳塔罗</span>（前锋，国米射手）· <span class="star-name">恩佐</span>（中场，切尔西核心）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇩🇿</span> 阿尔及利亚 <span class="star-rating"><span class="star-full">★★★★</span><span class="star-empty">★</span></span></div>
+            <div class="team-desc">北非足球骄傲，2019 年非洲杯冠军。技术细腻，球员多在法国和欧洲踢球。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">马赫雷斯</span>（左脚技术精湛）· <span class="star-name">本纳塞尔</span>（中场，AC米兰核心）· <span class="star-name">本拉赫马</span>（边锋，突破好手）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇦🇹</span> 奥地利 <span class="star-rating"><span class="star-full">★★★½</span><span class="star-empty">★</span></span></div>
+            <div class="team-desc">中欧足球强国，风格硬朗、战术纪律强。阿拉巴、萨比策都是名将。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">萨比策</span>（全能中场）· <span class="star-name">阿瑙托维奇</span>（前锋，个性鲜明）· <span class="star-name">阿拉巴</span>（后卫，皇马名将）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇯🇴</span> 约旦 <span class="star-rating"><span class="star-full">★★½</span><span class="star-empty">★★★</span></span> <span class="must-watch">🎉 首次参赛</span></div>
+            <div class="team-desc">西亚新兴力量，历史上首次晋级世界杯！整体打法成熟。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">塔马利</span>（前锋，法甲踢球）· <span class="star-name">哈达德</span>（后卫，防守核心）</div>
+        </div>
+
+        <div class="predict-box">
+            <div class="p-title">🔮 小组出线排名预测</div>
+            <div class="predict-row"><span class="predict-rank">🥇 第 1</span><span class="predict-flag">🇦🇷</span> 阿根廷（卫冕冠军，梅西最后一舞）</div>
+            <div class="predict-row"><span class="predict-rank">🥈 第 2</span><span class="predict-flag">🇩🇿</span> 阿尔及利亚（非洲冠军，实力占优）</div>
+            <div class="predict-row"><span class="predict-rank">🥉 第 3</span><span class="predict-flag">🇦🇹</span> 奥地利（有机会争最好第三名）</div>
+            <div class="predict-row"><span class="predict-rank">第 4</span><span class="predict-flag">🇯🇴</span> 约旦（首次参赛，积累经验）</div>
+        </div>
+
+        <div class="key-match-box">
+            <div class="km-title">⚽ J 组重点比赛</div>
+            <div class="km-info">🇦🇷 阿根廷 vs 阿尔及利亚 🇩🇿 — 🗓️ 6月17日（周四）09:00 | CCTV-5 ⭐</div>
+            <div class="km-desc">梅西本届世界杯首秀！卫冕冠军阿根廷亮相。马赫雷斯和梅西两大技术天才同场竞技。上午 9 点开球，时间非常好！一定要看梅西最后一届世界杯的首战！</div>
+            <div class="km-info km-sep">🇦🇷 阿根廷 vs 奥地利 🇦🇹 — 🗓️ 6月23日（周三）01:00</div>
+            <div class="km-desc">梅西第二场小组赛。奥地利阿拉巴和萨比策能否阻挡卫冕冠军？阿根廷提前出线关键战。</div>
+            <div class="km-info km-sep">🇯🇴 约旦 vs 阿根廷 🇦🇷 — 🗓️ 6月28日（周一）10:00 | ⭐ 梅西收官</div>
+            <div class="km-desc">梅西小组赛最后一场！约旦首次参加世界杯，面对卫冕冠军是他们的荣耀时刻。</div>
+        </div>
+    </div>
+
+    <!-- ======================== K 组 ======================== -->
+    <div class="group-card">
+        <div class="group-header">
+            <span class="group-label">K 组</span>
+            <span class="group-tag">⭐ C罗谢幕</span>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇵🇹</span> 葡萄牙 <span class="star-rating"><span class="star-full">★★★★½</span></span> <span class="must-watch">必看</span></div>
+            <div class="team-desc">欧洲杯冠军，C罗今年 41 岁，绝对是最后一届世界杯。葡萄牙人才济济，技术华丽。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">C罗</span>（41岁，最后一届！）· <span class="star-name">菲利克斯</span>（前锋，技术好）· <span class="star-name">B席</span>（中场，曼城大脑）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇨🇩</span> 民主刚果 <span class="star-rating"><span class="star-full">★★★</span><span class="star-empty">★★</span></span></div>
+            <div class="team-desc">中部非洲足球大国，两届非洲杯冠军。球员身体素质出色。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">维萨</span>（前锋，英超踢球）· <span class="star-name">姆本巴</span>（后卫，防守悍将）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇺🇿</span> 乌兹别克斯坦 <span class="star-rating"><span class="star-full">★★½</span><span class="star-empty">★★★</span></span> <span class="must-watch">🎉 首次参赛</span></div>
+            <div class="team-desc">中亚足球旗帜，多年冲击世界杯终于成功！讲究技术和配合。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">肖穆罗多夫</span>（前锋，意甲踢球）· <span class="star-name">马沙里波夫</span>（边锋，突破犀利）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇨🇴</span> 哥伦比亚 <span class="star-rating"><span class="star-full">★★★½</span><span class="star-empty">★</span></span></div>
+            <div class="team-desc">南美足球劲旅，2014 年打进八强。充满热情和创造力，踢法华丽。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">路易斯·迪亚斯</span>（边锋，利物浦快马）· <span class="star-name">哈梅斯</span>（老将，2014金靴）· <span class="star-name">米纳</span>（后卫，头球能力强）</div>
+        </div>
+
+        <div class="predict-box">
+            <div class="p-title">🔮 小组出线排名预测</div>
+            <div class="predict-row"><span class="predict-rank">🥇 第 1</span><span class="predict-flag">🇵🇹</span> 葡萄牙（C罗最后一舞，实力明显占优）</div>
+            <div class="predict-row"><span class="predict-rank">🥈 第 2</span><span class="predict-flag">🇨🇴</span> 哥伦比亚（南美劲旅，经验丰富）</div>
+            <div class="predict-row"><span class="predict-rank">🥉 第 3</span><span class="predict-flag">🇨🇩</span> 民主刚果（非洲球队可能爆冷）</div>
+            <div class="predict-row"><span class="predict-rank">第 4</span><span class="predict-flag">🇺🇿</span> 乌兹别克斯坦（首次参赛，积累经验）</div>
+        </div>
+
+        <div class="key-match-box">
+            <div class="km-title">⚽ K 组重点比赛</div>
+            <div class="km-info">🇵🇹 葡萄牙 vs 刚果(金) 🇨🇩 — 🗓️ 6月18日（周五）01:00 | ⭐ C罗亮相</div>
+            <div class="km-desc">C罗本届世界杯首秀！41 岁传奇的最后一届，葡萄牙黄金一代的谢幕之旅。看一场少一场。</div>
+            <div class="km-info km-sep">🇺🇿 乌兹别克斯坦 vs 哥伦比亚 🇨🇴 — 🗓️ 6月18日（周五）10:00</div>
+            <div class="km-desc">首次参赛的中亚新军对阵南美劲旅。乌兹别克斯坦能否创造历史？迪亚斯的速度将检验中亚防线。</div>
+            <div class="km-info km-sep">🇨🇴 哥伦比亚 vs 葡萄牙 🇵🇹 — 🗓️ 6月28日（周一）07:30 | CCTV-5</div>
+            <div class="km-desc">C罗小组赛收官！路易斯·迪亚斯的速度对葡萄牙防线构成巨大威胁。C罗最后一届小组赛最后一场。</div>
+        </div>
+    </div>
+
+    <!-- ======================== L 组 ======================== -->
+    <div class="group-card">
+        <div class="group-header">
+            <span class="group-label">L 组</span>
+            <span class="group-tag">青春风暴</span>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🏴󠁧󠁢󠁥󠁮󠁧󠁿</span> 英格兰 <span class="star-rating"><span class="star-full">★★★★½</span></span> <span class="must-watch">传统豪门</span></div>
+            <div class="team-desc">现代足球发源地，1966 年世界杯冠军。拥有英超联赛，人才济济。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">贝林厄姆</span>（世界级中场，皇马核心）· <span class="star-name">凯恩</span>（队长，顶级射手）· <span class="star-name">萨卡</span>（边锋，阿森纳天才）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇭🇷</span> 克罗地亚 <span class="star-rating"><span class="star-full">★★★★</span><span class="star-empty">★</span></span></div>
+            <div class="team-desc">人口仅 400 多万，却连续两届世界杯获得奖牌（2018 亚军、2022 季军）。红白格子球衣非常好认。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">莫德里奇</span>（39岁，最后一届）· <span class="star-name">科瓦契奇</span>（中场，曼城主力）· <span class="star-name">格瓦迪奥尔</span>（后卫，世界级）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇬🇭</span> 加纳 <span class="star-rating"><span class="star-full">★★★</span><span class="star-empty">★★</span></span></div>
+            <div class="team-desc">西非足球强国，四次参加世界杯，最好成绩八强（2010）。以身体素质和激情著称。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">库杜斯</span>（中场，西汉姆核心）· <span class="star-name">托马斯</span>（中场，阿森纳悍将）</div>
+        </div>
+
+        <div class="team-intro">
+            <div class="team-head"><span class="flag">🇵🇦</span> 巴拿马 <span class="star-rating"><span class="star-full">★★½</span><span class="star-empty">★★★</span></span></div>
+            <div class="team-desc">中美洲足球代表，以拼劲和团队精神著称。</div>
+            <div class="star-player-line">⭐ 关注球星：<span class="star-name">卡拉斯基利亚</span>（中场，场上大脑）· <span class="star-name">伊斯梅尔·迪亚斯</span>（前锋，速度型）</div>
+        </div>
+
+        <div class="predict-box">
+            <div class="p-title">🔮 小组出线排名预测</div>
+            <div class="predict-row"><span class="predict-rank">🥇 第 1</span><span class="predict-flag">🏴󠁧󠁢󠁥󠁮󠁧󠁿</span> 英格兰（身价最高，实力最强）</div>
+            <div class="predict-row"><span class="predict-rank">🥈 第 2</span><span class="predict-flag">🇭🇷</span> 克罗地亚（大赛经验丰富，莫德里奇谢幕）</div>
+            <div class="predict-row"><span class="predict-rank">🥉 第 3</span><span class="predict-flag">🇬🇭</span> 加纳（非洲劲旅，可能争夺第三出线）</div>
+            <div class="predict-row"><span class="predict-rank">第 4</span><span class="predict-flag">🇵🇦</span> 巴拿马（实力较弱）</div>
+        </div>
+
+        <div class="key-match-box">
+            <div class="km-title">⚽ L 组重点比赛</div>
+            <div class="km-info">🏴󠁧󠁢󠁥󠁮󠁧󠁿 英格兰 vs 克罗地亚 🇭🇷 — 🗓️ 6月18日（周五）04:00 | CCTV-5</div>
+            <div class="km-desc">青春风暴 vs 格子军团！贝林厄姆（21岁）对阵莫德里奇（39岁），相差 18 岁的两代中场大师。克罗地亚的坚韧能否抵挡英格兰的冲击？</div>
+            <div class="km-info km-sep">🏴󠁧󠁢󠁥󠁮󠁧󠁿 英格兰 vs 加纳 🇬🇭 — 🗓️ 6月24日（周四）04:00</div>
+            <div class="km-desc">英格兰青春风暴 vs 加纳非洲力量。凯恩和贝林厄姆的火力全开，加纳能否爆冷？</div>
+            <div class="km-info km-sep">🇭🇷 克罗地亚 vs 加纳 🇬🇭 — 🗓️ 6月28日（周一）05:00</div>
+            <div class="km-desc">莫德里奇最后一届小组赛收官！克罗地亚格子军团对阵非洲劲旅，出线关键战。</div>
+        </div>
+    </div>
+
+    <!-- ===== 星级说明 ===== -->
+    <div class="highlight-box" style="font-size:22px;">
+        <strong>📊 星级说明：</strong><br>
+        <span class="star-full">★★★★★</span> = 世界顶级强队（夺冠大热门）<br>
+        <span class="star-full">★★★★½</span> = 实力强劲（有争冠实力）<br>
+        <span class="star-full">★★★★</span> = 强队（小组出线无忧）<br>
+        <span class="star-full">★★★½</span> = 中上游（有望小组出线）<br>
+        <span class="star-full">★★★</span> = 中游（需努力争出线）<br>
+        <span class="star-full">★★½</span> = 中下游（黑马潜质）<br>
+        <span class="star-full">★★</span> = 弱旅（爆冷是惊喜）
+    </div>
+
+    <!-- ===== 传奇告别 ===== -->
+    <div class="highlight-box highlight-gold">
+        <strong>⭐ 今年最值得看的三个老将：</strong><br>
+        🇦🇷 <strong>梅西</strong>（39 岁·阿根廷·<span class="star-full">★★★★★</span>）— 最后一届世界杯<br>
+        🇵🇹 <strong>C罗</strong>（41 岁·葡萄牙·<span class="star-full">★★★★½</span>）— 最后一届世界杯<br>
+        🇭🇷 <strong>莫德里奇</strong>（39 岁·克罗地亚·<span class="star-full">★★★★</span>）— 最后一届世界杯<br>
+        <strong>这代人的青春要结束了，看一场少一场！</strong>
+    </div>
+
+    <!-- ===== 五、怎么看直播 ===== -->
+    <h2>五、怎么看直播？</h2>
+    <div class="info-grid">
+        <div class="info-card"><span class="label">📺 电视</span><strong>CCTV-5 / CCTV-5+</strong> 大部分比赛都会播</div>
+        <div class="info-card"><span class="label">📱 手机 / 电脑</span><strong>咪咕视频</strong> · <strong>抖音</strong></div>
+    </div>
+    <div class="highlight-box highlight-green">
+        <strong>⏰ 好消息！约 70% 的比赛不用熬夜！</strong><br>
+        大部分比赛对应北京时间 <strong>早上 6:00 ～ 11:00</strong>。<br>
+        只有少数凌晨的比赛（比如决赛是凌晨 3:00）。<br>
+        <strong>CCTV-5 打开电视就能看，最方便！</strong>
+    </div>
+
+    <!-- ===== 六、完整赛程 ===== -->
+    <h2>六、完整赛程表（北京时间）</h2>
+    <p>下面列出所有小组赛赛程。⭐ 标记的是重点推荐的比赛。</p>
+
+    <h3>📅 第 1 轮</h3>
+
+    <div class="matchday">
+        <div class="matchday-header"><span>6 月 12 日（周六）</span><span class="md-label">开幕日</span></div>
+        <div class="match-row"><span class="match-time">03:00</span><span class="match-vs">🇲🇽 墨西哥 vs 南非 🇿🇦 <span class="match-star">⭐ 揭幕战</span></span><span class="match-group">A组</span></div>
+        <div class="match-row"><span class="match-time">10:00</span><span class="match-vs">🇰🇷 韩国 vs 捷克 🇨🇿</span><span class="match-group">A组</span></div>
+        <div class="matchday-highlight">⭐ 揭幕战！墨西哥城阿兹特克体育场，世界杯开始了！</div>
+    </div>
+
+    <div class="matchday">
+        <div class="matchday-header"><span>6 月 13 日（周日）</span></div>
+        <div class="match-row"><span class="match-time">03:00</span><span class="match-vs">🇨🇦 加拿大 vs 波黑 🇧🇦</span><span class="match-group">B组</span></div>
+        <div class="match-row"><span class="match-time">09:00</span><span class="match-vs">🇺🇸 美国 vs 巴拉圭 🇵🇾 <span class="match-star">⭐ 东道主首秀</span></span><span class="match-group">D组</span></div>
+        <div class="match-row"><span class="match-time">12:00</span><span class="match-vs">🇦🇺 澳大利亚 vs 土耳其 🇹🇷</span><span class="match-group">D组</span></div>
+    </div>
+
+    <div class="matchday">
+        <div class="matchday-header"><span>6 月 14 日（周一）</span></div>
+        <div class="match-row"><span class="match-time">03:00</span><span class="match-vs">🇶🇦 卡塔尔 vs 瑞士 🇨🇭</span><span class="match-group">B组</span></div>
+        <div class="match-row"><span class="match-time">06:00</span><span class="match-vs">🇧🇷 巴西 vs 摩洛哥 🇲🇦 <span class="match-star">⭐ 强强对话</span></span><span class="match-group">C组</span></div>
+        <div class="match-row"><span class="match-time">09:00</span><span class="match-vs">🇭🇹 海地 vs 苏格兰 🏴󠁧󠁢󠁳󠁣󠁴󠁿</span><span class="match-group">C组</span></div>
+    </div>
+
+    <div class="matchday">
+        <div class="matchday-header"><span>6 月 15 日（周二）</span></div>
+        <div class="match-row"><span class="match-time">01:00</span><span class="match-vs">🇩🇪 德国 vs 库拉索 🇨🇼</span><span class="match-group">E组</span></div>
+        <div class="match-row"><span class="match-time">04:00</span><span class="match-vs">🇳🇱 荷兰 vs 日本 🇯🇵 <span class="match-star">⭐ 推荐</span></span><span class="match-group">F组</span></div>
+        <div class="match-row"><span class="match-time">07:00</span><span class="match-vs">🇨🇮 科特迪瓦 vs 厄瓜多尔 🇪🇨</span><span class="match-group">E组</span></div>
+        <div class="match-row"><span class="match-time">10:00</span><span class="match-vs">🇸🇪 瑞典 vs 突尼斯 🇹🇳</span><span class="match-group">F组</span></div>
+    </div>
+
+    <div class="matchday">
+        <div class="matchday-header"><span>6 月 16 日（周三）</span></div>
+        <div class="match-row"><span class="match-time">00:00</span><span class="match-vs">🇪🇸 西班牙 vs 佛得角 🇨🇻</span><span class="match-group">H组</span></div>
+        <div class="match-row"><span class="match-time">03:00</span><span class="match-vs">🇧🇪 比利时 vs 埃及 🇪🇬 <span class="match-star">⭐ 德布劳内 vs 萨拉赫</span></span><span class="match-group">G组</span></div>
+        <div class="match-row"><span class="match-time">06:00</span><span class="match-vs">🇸🇦 沙特 vs 乌拉圭 🇺🇾</span><span class="match-group">H组</span></div>
+        <div class="match-row"><span class="match-time">09:00</span><span class="match-vs">🇮🇷 伊朗 vs 新西兰 🇳🇿</span><span class="match-group">G组</span></div>
+        <div class="match-row"><span class="match-time">12:00</span><span class="match-vs">🇦🇹 奥地利 vs 约旦 🇯🇴</span><span class="match-group">J组</span></div>
+    </div>
+
+    <div class="matchday">
+        <div class="matchday-header"><span>6 月 17 日（周四）</span></div>
+        <div class="match-row"><span class="match-time">03:00</span><span class="match-vs">🇫🇷 法国 vs 塞内加尔 🇸🇳</span><span class="match-group">I组</span></div>
+        <div class="match-row"><span class="match-time">06:00</span><span class="match-vs">🇮🇶 伊拉克 vs 挪威 🇳🇴 <span class="match-star">⭐ 哈兰德亮相</span></span><span class="match-group">I组</span></div>
+        <div class="match-row"><span class="match-time">09:00</span><span class="match-vs">🇦🇷 阿根廷 vs 阿尔及利亚 🇩🇿 <span class="match-star">⭐ 梅西亮相！</span></span><span class="match-group">J组</span></div>
+    </div>
+
+    <div class="matchday">
+        <div class="matchday-header"><span>6 月 18 日（周五）</span></div>
+        <div class="match-row"><span class="match-time">01:00</span><span class="match-vs">🇵🇹 葡萄牙 vs 刚果(金) 🇨🇩 <span class="match-star">⭐ C罗亮相</span></span><span class="match-group">K组</span></div>
+        <div class="match-row"><span class="match-time">04:00</span><span class="match-vs">🏴󠁧󠁢󠁥󠁮󠁧󠁿 英格兰 vs 克罗地亚 🇭🇷 <span class="match-star">⭐ 贝林厄姆 vs 莫德里奇</span></span><span class="match-group">L组</span></div>
+        <div class="match-row"><span class="match-time">07:00</span><span class="match-vs">🇬🇭 加纳 vs 巴拿马 🇵🇦</span><span class="match-group">L组</span></div>
+        <div class="match-row"><span class="match-time">10:00</span><span class="match-vs">🇺🇿 乌兹别克斯坦 vs 哥伦比亚 🇨🇴</span><span class="match-group">K组</span></div>
+    </div>
+
+    <h3>📅 第 2 轮</h3>
+
+    <div class="matchday">
+        <div class="matchday-header"><span>6 月 19 日（周六）</span></div>
+        <div class="match-row"><span class="match-time">00:00</span><span class="match-vs">🇨🇿 捷克 vs 南非 🇿🇦</span><span class="match-group">A组</span></div>
+        <div class="match-row"><span class="match-time">03:00</span><span class="match-vs">🇨🇭 瑞士 vs 波黑 🇧🇦</span><span class="match-group">B组</span></div>
+        <div class="match-row"><span class="match-time">06:00</span><span class="match-vs">🇨🇦 加拿大 vs 卡塔尔 🇶🇦</span><span class="match-group">B组</span></div>
+        <div class="match-row"><span class="match-time">09:00</span><span class="match-vs">🇲🇽 墨西哥 vs 韩国 🇰🇷 <span class="match-star">⭐ 推荐</span></span><span class="match-group">A组</span></div>
+        <div class="match-row"><span class="match-time">12:00</span><span class="match-vs">🇹🇷 土耳其 vs 巴拉圭 🇵🇾</span><span class="match-group">D组</span></div>
+    </div>
+
+    <div class="matchday">
+        <div class="matchday-header"><span>6 月 20 日（周日）</span></div>
+        <div class="match-row"><span class="match-time">03:00</span><span class="match-vs">🇺🇸 美国 vs 澳大利亚 🇦🇺</span><span class="match-group">D组</span></div>
+        <div class="match-row"><span class="match-time">06:00</span><span class="match-vs">🏴󠁧󠁢󠁳󠁣󠁴󠁿 苏格兰 vs 摩洛哥 🇲🇦</span><span class="match-group">C组</span></div>
+        <div class="match-row"><span class="match-time">09:00</span><span class="match-vs">🇧🇷 巴西 vs 海地 🇭🇹</span><span class="match-group">C组</span></div>
+        <div class="match-row"><span class="match-time">12:00</span><span class="match-vs">🇹🇳 突尼斯 vs 日本 🇯🇵 <span class="match-star">⭐ 世界杯第1000场</span></span><span class="match-group">F组</span></div>
+    </div>
+
+    <div class="matchday">
+        <div class="matchday-header"><span>6 月 21 日（周一）</span></div>
+        <div class="match-row"><span class="match-time">01:00</span><span class="match-vs">🇳🇱 荷兰 vs 瑞典 🇸🇪</span><span class="match-group">F组</span></div>
+        <div class="match-row"><span class="match-time">04:00</span><span class="match-vs">🇩🇪 德国 vs 科特迪瓦 🇨🇮</span><span class="match-group">E组</span></div>
+        <div class="match-row"><span class="match-time">08:00</span><span class="match-vs">🇪🇨 厄瓜多尔 vs 库拉索 🇨🇼</span><span class="match-group">E组</span></div>
+    </div>
+
+    <div class="matchday">
+        <div class="matchday-header"><span>6 月 22 日（周二）</span></div>
+        <div class="match-row"><span class="match-time">00:00</span><span class="match-vs">🇪🇸 西班牙 vs 沙特 🇸🇦</span><span class="match-group">H组</span></div>
+        <div class="match-row"><span class="match-time">03:00</span><span class="match-vs">🇧🇪 比利时 vs 伊朗 🇮🇷</span><span class="match-group">G组</span></div>
+        <div class="match-row"><span class="match-time">06:00</span><span class="match-vs">🇺🇾 乌拉圭 vs 佛得角 🇨🇻</span><span class="match-group">H组</span></div>
+        <div class="match-row"><span class="match-time">09:00</span><span class="match-vs">🇳🇿 新西兰 vs 埃及 🇪🇬</span><span class="match-group">G组</span></div>
+    </div>
+
+    <div class="matchday">
+        <div class="matchday-header"><span>6 月 23 日（周三）</span></div>
+        <div class="match-row"><span class="match-time">01:00</span><span class="match-vs">🇦🇷 阿根廷 vs 奥地利 🇦🇹 <span class="match-star">⭐ 梅西第二场</span></span><span class="match-group">J组</span></div>
+        <div class="match-row"><span class="match-time">05:00</span><span class="match-vs">🇫🇷 法国 vs 伊拉克 🇮🇶</span><span class="match-group">I组</span></div>
+        <div class="match-row"><span class="match-time">08:00</span><span class="match-vs">🇳🇴 挪威 vs 塞内加尔 🇸🇳 <span class="match-star">⭐ 哈兰德 vs 马内</span></span><span class="match-group">I组</span></div>
+        <div class="match-row"><span class="match-time">11:00</span><span class="match-vs">🇯🇴 约旦 vs 阿尔及利亚 🇩🇿</span><span class="match-group">J组</span></div>
+    </div>
+
+    <div class="matchday">
+        <div class="matchday-header"><span>6 月 24 日（周四）</span></div>
+        <div class="match-row"><span class="match-time">01:00</span><span class="match-vs">🇵🇹 葡萄牙 vs 乌兹别克斯坦 🇺🇿 <span class="match-star">⭐ C罗第二场</span></span><span class="match-group">K组</span></div>
+        <div class="match-row"><span class="match-time">04:00</span><span class="match-vs">🏴󠁧󠁢󠁥󠁮󠁧󠁿 英格兰 vs 加纳 🇬🇭</span><span class="match-group">L组</span></div>
+        <div class="match-row"><span class="match-time">07:00</span><span class="match-vs">🇵🇦 巴拿马 vs 克罗地亚 🇭🇷</span><span class="match-group">L组</span></div>
+        <div class="match-row"><span class="match-time">10:00</span><span class="match-vs">🇨🇴 哥伦比亚 vs 刚果(金) 🇨🇩</span><span class="match-group">K组</span></div>
+    </div>
+
+    <h3>📅 第 3 轮（同组同时开球，决定出线）</h3>
+
+    <div class="matchday">
+        <div class="matchday-header"><span>6 月 25 日（周五）</span></div>
+        <div class="match-row"><span class="match-time">03:00</span><span class="match-vs">🇨🇭 瑞士 vs 加拿大 🇨🇦</span><span class="match-group">B组</span></div>
+        <div class="match-row"><span class="match-time" class="match-time-sub">03:00</span><span class="match-vs">🇧🇦 波黑 vs 卡塔尔 🇶🇦</span><span class="match-group">B组</span></div>
+        <div class="match-row"><span class="match-time">06:00</span><span class="match-vs">🏴󠁧󠁢󠁳󠁣󠁴󠁿 苏格兰 vs 巴西 🇧🇷</span><span class="match-group">C组</span></div>
+        <div class="match-row"><span class="match-time" class="match-time-sub">06:00</span><span class="match-vs">🇲🇦 摩洛哥 vs 海地 🇭🇹</span><span class="match-group">C组</span></div>
+        <div class="match-row"><span class="match-time">09:00</span><span class="match-vs">🇨🇿 捷克 vs 墨西哥 🇲🇽</span><span class="match-group">A组</span></div>
+        <div class="match-row"><span class="match-time" class="match-time-sub">09:00</span><span class="match-vs">🇿🇦 南非 vs 韩国 🇰🇷</span><span class="match-group">A组</span></div>
+    </div>
+
+    <div class="matchday">
+        <div class="matchday-header"><span>6 月 26 日（周六）</span></div>
+        <div class="match-row"><span class="match-time">04:00</span><span class="match-vs">🇪🇨 厄瓜多尔 vs 德国 🇩🇪 <span class="match-star">⭐ 出线关键战</span></span><span class="match-group">E组</span></div>
+        <div class="match-row"><span class="match-time" class="match-time-sub">04:00</span><span class="match-vs">🇨🇼 库拉索 vs 科特迪瓦 🇨🇮</span><span class="match-group">E组</span></div>
+        <div class="match-row"><span class="match-time">07:00</span><span class="match-vs">🇯🇵 日本 vs 瑞典 🇸🇪 <span class="match-star">⭐ 推荐</span></span><span class="match-group">F组</span></div>
+        <div class="match-row"><span class="match-time" class="match-time-sub">07:00</span><span class="match-vs">🇹🇳 突尼斯 vs 荷兰 🇳🇱</span><span class="match-group">F组</span></div>
+        <div class="match-row"><span class="match-time">10:00</span><span class="match-vs">🇹🇷 土耳其 vs 美国 🇺🇸</span><span class="match-group">D组</span></div>
+        <div class="match-row"><span class="match-time" class="match-time-sub">10:00</span><span class="match-vs">🇵🇾 巴拉圭 vs 澳大利亚 🇦🇺</span><span class="match-group">D组</span></div>
+    </div>
+
+    <div class="matchday">
+        <div class="matchday-header"><span>6 月 27 日（周日）</span></div>
+        <div class="match-row"><span class="match-time">03:00</span><span class="match-vs">🇳🇴 挪威 vs 法国 🇫🇷 <span class="match-star">⭐ 哈兰德 vs 姆巴佩！</span></span><span class="match-group">I组</span></div>
+        <div class="match-row"><span class="match-time" class="match-time-sub">03:00</span><span class="match-vs">🇸🇳 塞内加尔 vs 伊拉克 🇮🇶</span><span class="match-group">I组</span></div>
+        <div class="match-row"><span class="match-time">08:00</span><span class="match-vs">🇨🇻 佛得角 vs 沙特 🇸🇦</span><span class="match-group">H组</span></div>
+        <div class="match-row"><span class="match-time" class="match-time-sub">08:00</span><span class="match-vs">🇺🇾 乌拉圭 vs 西班牙 🇪🇸 <span class="match-star">⭐ 强强对话</span></span><span class="match-group">H组</span></div>
+        <div class="match-row"><span class="match-time">11:00</span><span class="match-vs">🇪🇬 埃及 vs 伊朗 🇮🇷</span><span class="match-group">G组</span></div>
+        <div class="match-row"><span class="match-time" class="match-time-sub">11:00</span><span class="match-vs">🇳🇿 新西兰 vs 比利时 🇧🇪</span><span class="match-group">G组</span></div>
+    </div>
+
+    <div class="matchday">
+        <div class="matchday-header"><span>6 月 28 日（周一）— 小组赛最后一天</span></div>
+        <div class="match-row"><span class="match-time">05:00</span><span class="match-vs">🇵🇦 巴拿马 vs 英格兰 🏴󠁧󠁢󠁥󠁮󠁧󠁿</span><span class="match-group">L组</span></div>
+        <div class="match-row"><span class="match-time" class="match-time-sub">05:00</span><span class="match-vs">🇭🇷 克罗地亚 vs 加纳 🇬🇭</span><span class="match-group">L组</span></div>
+        <div class="match-row"><span class="match-time">07:30</span><span class="match-vs">🇨🇴 哥伦比亚 vs 葡萄牙 🇵🇹 <span class="match-star">⭐ C罗收官</span></span><span class="match-group">K组</span></div>
+        <div class="match-row"><span class="match-time" class="match-time-sub">07:30</span><span class="match-vs">🇨🇩 刚果(金) vs 乌兹别克斯坦 🇺🇿</span><span class="match-group">K组</span></div>
+        <div class="match-row"><span class="match-time">10:00</span><span class="match-vs">🇩🇿 阿尔及利亚 vs 奥地利 🇦🇹</span><span class="match-group">J组</span></div>
+        <div class="match-row"><span class="match-time" class="match-time-sub">10:00</span><span class="match-vs">🇯🇴 约旦 vs 阿根廷 🇦🇷 <span class="match-star">⭐ 梅西收官</span></span><span class="match-group">J组</span></div>
+    </div>
+
+    <!-- ===== 淘汰赛 ===== -->
+    <h2>九、给老球迷的观赛小贴士</h2>
+    <div class="tip-card"><div class="tip-icon">🏠</div><div><strong>在家看最舒服</strong><br>大部分比赛在早上 6 点到 11 点，打开电视看 CCTV-5 就行，不用熬夜。</div></div>
+    <div class="tip-card"><div class="tip-icon">📺</div><div><strong>CCTV-5 最省心</strong><br>打开电视就能看，不用折腾手机和电脑。</div></div>
+    <div class="tip-card"><div class="tip-icon">👀</div><div><strong>重点关注三位老将</strong><br>梅西（39岁·<span class="star-full">★★★★★</span>）、C罗（41岁·<span class="star-full">★★★★½</span>）、莫德里奇（39岁·<span class="star-full">★★★★</span>），都是最后一届世界杯了！</div></div>
+    <div class="tip-card"><div class="tip-icon">🍵</div><div><strong>备好茶水零食</strong><br>早上看球记得准备热水和点心，边吃边看，舒舒服服。</div></div>
+    <div class="tip-card"><div class="tip-icon">⏰</div><div><strong>看重播也行</strong><br>凌晨的比赛不想熬夜的话，看重播一样精彩。</div></div>
+
+    <!-- ===== 结尾 ===== -->
+    <h2 style="text-align:center; border-bottom:none; margin-top:70px; font-size:38px;">
+        48 支球队 · 104 场比赛 · 39 天激战
+    </h2>
+    <p style="text-align:center; font-size:28px; font-weight:700; color:#c0392b; margin-top:20px;">
+        ⭐ 梅西最后一舞 · C罗告别演出 · 莫德里奇谢幕 ⭐
+    </p>
+    <p style="text-align:center; font-size:26px; margin-top:16px;">美国 · 加拿大 · 墨西哥 三国联办</p>
+    <p style="text-align:center; font-size:34px; font-weight:800; color:#1b3a5c; margin-top:28px;">7 月 20 日 · 凌晨 3:00 · 纽约决战</p>
+    <p style="text-align:center; font-size:48px; margin-top:30px;">⚽🏆⚽</p>
+
+    <div class="action-bar">
+        <button class="print-btn" onclick="window.print()">🖨️ 打印或保存 PDF（字体够大）</button>
+    </div>
+
+    <div class="footer">
+        制作于 2026 年 6 月 · 祝您看球愉快！<br>
+        数据来源：FIFA 官网 · 仅限个人参考
+    </div>
+
+</div>
+
+<script>document.querySelector('.print-btn')?.addEventListener('click', function(){ window.print(); });</script>
+</body>
+</html>
